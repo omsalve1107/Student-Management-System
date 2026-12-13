@@ -1,6 +1,5 @@
-
-Employee Management System
-A web-based Employee Management System built with Java and Spring Boot. It provides basic CRUD operations for maintaining employee records in a MySQL database.
+Student Management System
+A web-based Student Management System built with Java and Spring Boot. The application provides basic CRUD functionality for maintaining student records in a MySQL database.
 
 Technologies Used
 Java 17
@@ -10,50 +9,50 @@ Spring Data JPA
 Hibernate
 MySQL
 Thymeleaf
-HTML
-Bootstrap
+Bootstrap 5
 Maven
 Features
-Add an employee
-View the employee list
-Update employee details
-Delete an employee
-Persist employee records in MySQL
-Each employee record contains a first name, last name, and email address.
+Add a student
+View the list of students
+Update student details
+Delete a student
+Store student records in MySQL
+Each student record contains a first name, last name, and email address.
 
 Project Structure
 src/main/java/in/sp/main/
-├── EmployeeManagementSystemApplication.java
-├── controller/
-│   └── EmployeeController.java
+├── StudentManagementSysetemApplication.java
+├── controllers/
+│   └── StudentController.java
 ├── entities/
-│   └── Employee.java
+│   └── Student.java
 ├── repository/
-│   └── EmployeeRepository.java
-└── service/
-    ├── EmployeeService.java
-    └── EmployeeServiceImpl.java
+│   └── StudentRepository.java
+└── services/
+    ├── StudentService.java
+    └── impl/
+        └── StudentServiceImpl.java
 
 src/main/resources/
 ├── application.properties
 └── templates/
-    ├── index.html
-    ├── new_employee.html
-    └── update_employee.html
+    ├── students.html
+    ├── create_student.html
+    └── edit_student.html
 Prerequisites
-JDK 17 or later
+JDK 17
 MySQL Server
 IntelliJ IDEA, Eclipse, or another Java IDE
 Maven (or use the included Maven Wrapper)
 Setup and Run
-Clone the repository:
+Clone this repository:
 
 git clone YOUR_REPOSITORY_URL
-cd Employee_Management_System
+cd Student_Management_Sysetem
 Create the database in MySQL:
 
-CREATE DATABASE EMS;
-Set your database environment variables before starting the application.
+CREATE DATABASE Student_Management_System;
+Configure your local database credentials using environment variables.
 
 Windows PowerShell:
 
@@ -63,28 +62,26 @@ macOS/Linux:
 
 export DB_USERNAME="root"
 export DB_PASSWORD="your_mysql_password"
-Replace the example username/password with your own local MySQL credentials. Do not commit real credentials to GitHub.
+Optionally set DB_URL if your MySQL server uses a different host, port, or database. Do not commit real credentials to GitHub.
 
 Run the application from the project directory:
 
-./mvnw spring-boot:run
-On Windows, use:
+Windows:
 
 .\mvnw.cmd spring-boot:run
-Alternatively, import the project as a Maven project in your IDE and run EmployeeManagementSystemApplication.java.
+macOS/Linux:
+
+./mvnw spring-boot:run
+Alternatively, import the project as a Maven project in your IDE and run StudentManagementSysetemApplication.java.
 
 Open the application:
 
-http://localhost:3032
+http://localhost:2030/students
 
 Database Configuration
-The database URL, username, and password are read from environment variables. The default database URL points to a local MySQL instance and the EMS database.
+The database URL, username, and password are read from environment variables. The default URL points to a local MySQL instance and the Student_Management_System database.
 
 Hibernate is configured with ddl-auto=update, so it updates the table schema when the application starts. For production deployments, use a managed schema migration approach instead.
 
 Author
 Om Salve
-Employee-Management-System
-Employee Management System using Java, Spring Boot, MySQL, REST APIs and Thymeleaf .
-
-e5c50b39048920dc348f0e6840f24a0db5a53270
